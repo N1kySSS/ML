@@ -99,7 +99,8 @@ pip install -q megadetector datasets open_clip_torch
 ## 7. Пример работы
 
 Снимок № 4727 из датасета:
-<img width="600" alt="Example" src="https://github.com/user-attachments/assets/b3ec067a-e86a-4690-badc-f22340d3f34e" />
+
+<img width="600" alt="Example" src="https://github.com/user-attachments/assets/b3ec067a-e86a-4690-badc-f22340d3f34e"/>
 
 
 |                              | Результат                          |
